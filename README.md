@@ -135,3 +135,7 @@ W1/W2 两轮消融扫描 `w_cos ∈ {0.0, 0.2, 0.4, 0.6, 0.8, 1.0}`（rrf_k=60�
   `../enterprise-rag/hybrid/RESULTS_M1.md`；`enterprise-rag/baseline/` 是本仓
   的冻结复制，逻辑与语料未改。
 - 许可：MIT（见 `LICENSE`，与 `bline/LICENSE` 一致）。
+
+## 更多
+
+这只是其中一件。其余项目（含每个数字的落盘来源与复现命令）在 [AI Agent 求职作品集](https://wanxiangapp.xyz/portfolio/) 里。
