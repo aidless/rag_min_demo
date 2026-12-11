@@ -5,3 +5,6 @@
 
 # torch>=2.0  # bline/w5_context.py:59
 # transformers>=4.40  # bline/w5_context.py:60
+
+# Test runner (the suite runs under pytest)
+pytest>=8
