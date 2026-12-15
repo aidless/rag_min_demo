@@ -7,4 +7,4 @@
 # transformers>=4.40  # bline/w5_context.py:60
 
 # Test runner (the suite runs under pytest)
-pytest>=8
+pytest>=9.2.0
