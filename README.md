@@ -216,3 +216,5 @@ STATUS: WORK-IN-PROGRESS — not A yet
 Gap: the live GitHub About text is still the previous one-line description. This pull request cannot change repository settings. It should read: "Minimal zero-dependency character-bigram RAG teaching demo. A smoke pass is not retrieval quality, and the author-written set is not production use or adoption."
 
 缺口：线上 GitHub About 仍是旧的一句话。本 PR 改不到仓库设置。应改为：「最小零依赖字二元组 RAG 教学演示。冒烟跑通不是检索质量，作者自写题集也不等于生产使用或采用。」
+
+[历史说明和复算步骤](https://github.com/aidless/rag_min_demo/commits/main/README.md)
